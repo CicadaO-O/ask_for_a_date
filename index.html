@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>My Love</title>
+</head>
+<body>
+    <div class="container">
+        <div >
+            <h1 class = "header_text">Wanna go on date with me?</h1>
+        </div>
+        <div class="gif_container">
+            <img id="Gifs" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdtZ2JiZDR0a3lvMWF4OG8yc3p6Ymdvd3g2d245amdveDhyYmx6eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="Cute animated illustration">
+        </div>
+       
+        <div class = "buttons">
+            <button class="btn" id = "yesButton" onclick="nextPage()">Yes</button>
+            <button class="btn" id="noButton" onmouseover="moveButton()" onclick="moveButton()">No</button>
+
+
+            <script>
+                function nextPage() {
+                    window.location.href = "yes.html";
+                }
+                
+                function moveButton() {
+                    var x = Math.random() * (window.innerWidth - document.getElementById('noButton').offsetWidth) - 85;
+                    var y = Math.random() * (window.innerHeight - document.getElementById('noButton').offsetHeight) - 48;
+                    document.getElementById('noButton').style.left = `${x}px`;
+                    document.getElementById('noButton').style.top = `${y}px`;
+                }
+
+                // --------------------------//
+
+                
+                // List GIFS/ STickers jun ma use garxu
+                const images = [
+                    "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdtZ2JiZDR0a3lvMWF4OG8yc3p6Ymdvd3g2d245amdveDhyYmx6eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTFkOHpocXFidWp5bHR4a29qNXphcHNxN2t2Z3ZnaHkyZXB2Z2tkdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/hRBuuYmoxOcaRiWTfz/giphy.gif",
+
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXhscDBjdjJkcDVzMnN5cWY4djE2bnZiMXJxbm83Y2t5aGU4YnZ4ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SvvfK2dco188Wk4ZTq/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWZ0aDQzcjQwemd3OWd4a2N0eDlhazBmbmkzejk1Ynh1OG8zM2ZmMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/aiAYc1ulnN4dBKl2yz/giphy.gif",
+
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHIybHFpZXdqeWg3cWp4bWFoMWRiNHAzNWlkZmRuYmZwb3RzbDMyaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/QJYpv6UhYCcZ6De6ki/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3o4ZW9kNWM1bzlqZWZkMmVpZTdoY3phOTMxd3lzc3Bpa3N3djB0eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fC57chcxAehVzAAJ2m/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnl5NGp3ZHZzZ2VhZHgxcHl2ODVlOGU2cjV4dGJoZ3VoNXF1bWV2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/otxwaMQBfNh4ZNnvSm/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG50aTlucG01NjRvd3R1OGYyeWI0MDJiZmJsd2c4dzE1dWEwYmExdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/J6YVJWZh4J4IlYALlN/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2hzajA2cWxmb21jbDZ3NGtpaHVydnVuNGcyeDJiZmQyODNwOXJ3dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cbOun7SXza6TpmyUTZ/giphy.gif",
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWNmbnhvOTl1NDAxZzN3azI1bjFocWI1cjh3a2NkbzBrMmprcDg0ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/edwpQpTk8CbHiutY52/giphy.gif",
+
+
+                     "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYyaHRyc3U1emdqaWI2cGg3b2wxa2FtOHdweGs4b2QxN3lkamowNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WXywkyRqPtKji10u8z/giphy.gif",
+
+                     
+
+                    "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDNyeTN0dmU1d3N1dnl0MHRhamE3czFtMWljeDM3N2d4eG8zYnV3YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/lPM06f2zvk94jBAzlP/giphy.gif"
+
+
+                    // "image3.jpg",
+                    // "image4.gif"
+                ];
+
+                
+                let currentIndex = 0;
+
+                // Gif/img change garne function
+                function changeImage() {
+                    // Get the image element
+                    const imageElement = document.getElementById("Gifs");
+
+                    // Update the `src` attribute with the next image URL
+                    imageElement.src = images[currentIndex];
+
+                    // Move to the next image in the array, looping back to the start if necessary
+                    currentIndex = (currentIndex + 1) % images.length;
+                }
+
+                // Call changeImage() every 2.5 seconds (2500 milliseconds)
+                setInterval(changeImage, 2500);
+
+            </script> 
+        </div>
+    </div>
+</body>
+</html>

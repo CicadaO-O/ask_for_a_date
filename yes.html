@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>My Love</title>
+    <head>
+        <link rel="stylesheet" href="./yess_style.css">
+        
+    </head> 
+    <body>
+        <div class="container">
+            <div >
+                <h1 class = "header_text">Yaaahoooooooo!!!</h1>
+            </div>
+            <div class="gif_container">
+                <img id="gifs" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDV6M3Blb2Y2eWU3ZXR6dzgzZnY1cGJ3eWtyM3R5NHpwMWEwa2NueSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/e9JRak9jci3ruTA4kh/giphy.gif" alt="Cute animated illustration">
+            </div>
+        
+       
+
+        <script>
+
+            const images = [
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDV6M3Blb2Y2eWU3ZXR6dzgzZnY1cGJ3eWtyM3R5NHpwMWEwa2NueSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/e9JRak9jci3ruTA4kh/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3BhNWk3MmY2YzQ1YzN4Y3Q1c3AyenVoc29paHRmOTRhd2txbnF4YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/iCVzZwwE6QNAV2tEE0/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmViNHU0ZXJrbTN1eDY3enlna3l1Y3d4MTRyNHA5ZDMwa3VjZWgxYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Gz7fE68Ynjs0RLrSQ4/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3p4Zmp1dTZ4ZGZwbXQzbzE0Zmk5ZGw2eG93dWxxbGU3eHJsZXFjMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E0thNmIvFi7gxzHIyv/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGpxdTd2M3d5bmg1MGMzaDZiZjl6djF0Mnkxc3ZpMnRjNzFlOXp3eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/dtyLyeZQAGbu3OE3ZR/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWNnaGp2a3h3YXl3ZDRua3l0MnAyanR4dGIxaWM4eXFleG8xNG40NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/VgNk3XyaEibn5ggYQs/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3o2eWowa2VleG5iZmF4Z3ZwNWM0YmJjMDU5dzh3Z21qanlieGNwNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/AZmjwqLvVPJB2lx081/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHhxYWViNHpjb25zbTc5d2x0YzAwb3MzdzY0Ym1hZnV6M3oxeDdrOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/L5ccQ0NiItvusVvIYK/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDRlMXljZThhOWk1N2Fsd2hlMGp1dHc3Y3J5eXRiM3Z4YXl1ZHJucCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/PaGCStkJKb2lxpztTr/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDd0bjdvZG41emlzNnJicW5zdHFvYXc4d2UyN2VlZWs5OHJmenRjeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/HxdHJXT7hPYTpuHGZu/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExamt2a29lOWdqa3gxMTZ5NjE5OGhzdnIwaGMxaHEybDlwejA0NXFwbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/wuBduJG4DIVpMqwaEj/giphy.gif",
+
+            "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGE2b3YyaDNhdWlkcnJtOXF0ZW9obTBjaXYwYnBuYm9qejFucm9odSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/lGwPjFnvRICiOC1ttF/giphy.gif"
+
+            ];
+
+            let currentIndex = 0;
+
+            // Gif/img change garne function
+            function changeImage() {
+                // Get the image element
+                const imageElement = document.getElementById("gifs");
+
+                // Update the `src` attribute with the next image URL
+                imageElement.src = images[currentIndex];
+
+                // Move to the next image in the array, looping back to the start if necessary
+                currentIndex = (currentIndex + 1) % images.length;
+            }
+
+            // Call changeImage() every 2 seconds (2000 milliseconds)
+            setInterval(changeImage, 2000);
+
+        </script>
+        </div>
+    </body> 
+</html>
+
+
+
+<!-- 
+https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmViNHU0ZXJrbTN1eDY3enlna3l1Y3d4MTRyNHA5ZDMwa3VjZWgxYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Gz7fE68Ynjs0RLrSQ4/giphy.gif
+
+
+
+https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGE2b3YyaDNhdWlkcnJtOXF0ZW9obTBjaXYwYnBuYm9qejFucm9odSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/lGwPjFnvRICiOC1ttF/giphy.gif
+
+
+
+
+-->
